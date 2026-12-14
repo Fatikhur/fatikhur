@@ -4,7 +4,7 @@
 
 <br/>
 
-> **👨‍💻 About Me 😉**
+> **👨‍💻 About Me **
 
 - 🔭 Hi there ! I’m **[Fatikhur Rizki Nur Alfahrezi](https://www.linkedin.com/in/fatikhur-rizki)**
 - 🎓 Informatics Graduate from **Universitas Peradaban** with a strong focus on **IT Infrastructure**, **Network Administration**, and **IT Support**.
