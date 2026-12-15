@@ -8,7 +8,7 @@
 
 - 🔭 Hi there ! I’m **[Fatikhur Rizki Nur Alfahrezi](https://www.linkedin.com/in/fatikhur-rizki)**
 - 🎓 Informatics Graduate from **Universitas Peradaban** with a strong focus on **IT Infrastructure**, **Network Administration**, and **IT Support**.
-- 🏢 IT Support at **Erhanesia Digima Mukitama (Erdigma)** - present
+- 🏢 IT Support intern at **Erhanesia Digima Mukitama (Erdigma)** - present
 - 💼 Former **IT Support Intern** at **CV Saung IT Bumiayu** & **Universitas Muhammadiyah Purwokerto (UMP)**.
 - 📖 Former MSIB Program Batch 5 **Data & Software Engineer** at **RevoU** and MSIB batch 6 **Cyber Security Blue Team** at Metrodata Academy.
 - 🛡️ Certified in **Certified Network Defender (CND)** & **Certified Incident Handler (ECIH)** by **EC-Council**.
